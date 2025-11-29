@@ -1,4 +1,4 @@
-### 🎧 Bad Bunny Spotify & Lyrics Analysis (2025)
+### Bad Bunny Spotify & Lyrics Analysis (2025)
 
 This project analyzes Bad Bunny’s music using data fetched from the Spotify Web API and LyricsGenius API. It includes:
 
@@ -15,7 +15,7 @@ All analysis occurs in two notebooks:
 - nlp_viz.ipynb — Loads the CSV and performs NLP + visualization
 
 --- 
-📁 Project Structure
+Project Structure
 ```graphql
 your-project/
 │
@@ -31,9 +31,9 @@ your-project/
 └── env_secret/
     └── secrets.yml #  API credentials (ignored)
     ├── environment.yml
----
+
 ```
-### ⚙️ 1. Create Conda Environment
+### 1. Create Conda Environment
 
 This project includes an environment.yml file so anyone can recreate the exact environment.
 
@@ -48,18 +48,18 @@ conda activate spotify_env
 ```
 ---
 
-🔑 2. Setting Up API Credentials
+### 2. Setting Up API Credentials
 
 To run the Spotify and LyricsGenius API calls, you must create a secrets.yml file inside env_secret/.
 
-### 🎵 A. Get Spotify API Credentials
+### A. Get Spotify API Credentials
 
 - Go to the Spotify Developer Dashboard: https://developer.spotify.com/dashboard
 - Log in and click Create App
 - Once created, open your app and go to Settings
 - Copy Client ID and Client Secret
 
-### ✍️ B. Get LyricsGenius API Token
+### B. Get LyricsGenius API Token
 
 1. Go to: https://genius.com/api-clients
 2. Create an API client
@@ -67,7 +67,7 @@ To run the Spotify and LyricsGenius API calls, you must create a secrets.yml fil
 
 ---
 
-### 🧩 3. Store Your Credentials in secrets.yml
+### 3. Store Your Credentials in secrets.yml
 
 Inside your project, place this file at:
 
@@ -85,7 +85,7 @@ genius:
   token: "YOUR_GENIUS_ACCESS_TOKEN"
 ```
 
-### 🧼 4. Running the Project
+### 4. Running the Project
 ### Step 1 — Fetch & Clean Data
 
 Run the notebook:
