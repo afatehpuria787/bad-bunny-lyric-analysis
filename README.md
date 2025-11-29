@@ -16,6 +16,7 @@ All analysis occurs in two notebooks:
 
 --- 
 📁 Project Structure
+```graphql
 your-project/
 │
 ├── README.md
@@ -31,7 +32,7 @@ your-project/
     └── secrets.yml #  API credentials (ignored)
     ├── environment.yml
 ---
-
+```
 ### ⚙️ 1. Create Conda Environment
 
 This project includes an environment.yml file so anyone can recreate the exact environment.
