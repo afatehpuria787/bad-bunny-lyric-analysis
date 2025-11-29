@@ -7,7 +7,7 @@ This project analyzes Bad Bunny’s music using data fetched from the Spotify We
 - Analysis of track popularity across his entire discography
 - NLP analysis of lyrical content, including identifying 10 of the most common phrases across Bad Bunny’s discography
 
-Note that the data reflects his discography as of November 2025, in anticipation of Bad Bunny’s Super Bowl performance in February 2026.
+Note that the data reflects his discography as of November 2025, in anticipation of Bad Bunny’s Super Bowl performance in February 2026. The data cleaning will need to be reviewed if run at a later date.
 
 All analysis occurs in two notebooks:
 
