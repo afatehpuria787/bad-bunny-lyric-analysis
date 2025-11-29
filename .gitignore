@@ -1,0 +1,5 @@
+# Ignore only the secrets file
+env_secret/secrets.yml
+
+# Ignore data folder
+data/
